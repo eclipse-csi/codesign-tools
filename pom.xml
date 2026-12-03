@@ -272,7 +272,7 @@
         <plugin>
           <groupId>org.graalvm.buildtools</groupId>
           <artifactId>native-maven-plugin</artifactId>
-          <version>1.1.19</version>
+          <version>1.1.20</version>
         </plugin>
         <plugin>
           <groupId>org.asciidoctor</groupId>
@@ -282,7 +282,7 @@
         <plugin>
           <groupId>org.codehaus.mojo</groupId>
           <artifactId>flatten-maven-plugin</artifactId>
-          <version>1.9.0</version>
+          <version>1.10.0</version>
         </plugin>
         <plugin>
           <!-- Signs this project's own jars (codesign profile). This must be a released version,
