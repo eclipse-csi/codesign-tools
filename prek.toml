@@ -2,12 +2,12 @@
 # See https://prek.j178.dev for more information.
 #:schema https://www.schemastore.org/prek.json
 
-minimum_prek_version = "0.5.10"
+minimum_prek_version = "0.5.11"
 default_install_hook_types = ["pre-commit", "pre-push"]
 
 [[repos]]
 repo = "https://github.com/zizmorcore/zizmor-pre-commit"
-rev = "0eb9e4a60caf04df64b499ed1e8bef55f4440eae" # frozen: v1.33.0
+rev = "c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8" # frozen: v1.33.1
 hooks = [
   { id = "zizmor" },
 ]
@@ -37,7 +37,7 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/astral-sh/ruff-pre-commit"
-rev = "9026c9127e153371d7a78dfcb0c45ae2046a3d10" # frozen: v0.17.6
+rev = "38633d9dcfcefeec97cfd6ca7d3466f08dd696d4" # frozen: v0.17.7
 hooks = [
   { id = "ruff", args = ["--fix"], files = '^\.github/scripts/.*\.py$' },
   { id = "ruff-format", files = '^\.github/scripts/.*\.py$' },
@@ -73,14 +73,14 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/betterleaks/betterleaks"
-rev = "e07e69ba6a441313529b3e72be43ffdcc62bdf86" # frozen: v2.0.0-rc.9
+rev = "472d691343d43967d64a7f53677ec906a6aef8fa" # frozen: v2.0.0-rc.21
 hooks = [
   { id = "betterleaks" },
 ]
 
 [[repos]]
 repo = "https://github.com/trufflesecurity/trufflehog"
-rev = "d232362a64a09a9e7d58267b8f5acef00ae90e23" # frozen: v3.100.0
+rev = "4ef51f69ca6347aaa76a5e64a87eac9c0c909f71" # frozen: v3.100.1
 hooks = [
   { id = "trufflehog", stages = ["manual"] },
 ]
